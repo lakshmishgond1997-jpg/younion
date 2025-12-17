@@ -1,0 +1,51 @@
+.adminPage {
+  width: 56vh;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #8042b2;
+  @include mobile {
+    width: 100%;
+  }
+
+  .admin-card {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    text-align: center;
+
+    h2 {
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+
+      input {
+        margin-bottom: 15px;
+        padding: 12px 15px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+        transition: border-color 0.2s;
+
+        &:focus {
+          border-color: #4a90e2;
+          outline: none;
+        }
+      }
+    }
+
+    .message {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #e74c3c;
+    }
+  }
+}

@@ -1,0 +1,163 @@
+.dashboard {
+  //   padding: 30px;
+  background: #f4f6f9;
+  min-height: 100vh;
+  font-family: 'Arial', sans-serif;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  text-align: center;
+
+  h2,
+  h3 {
+    margin-bottom: 20px;
+    color: #222;
+    width: 20%;
+    margin-left: 10%;
+    @include mobile {
+      width: 30%;
+      font-size: 4vw;
+    }
+  }
+  .actions {
+    position: absolute;
+    display: flex;
+    width: 50%;
+    right: 5%;
+    top: 2%;
+    justify-content: space-between;
+    @include mobile {
+      width: 60%;
+      top: 4%;
+      margin-left: 5%;
+    }
+    button {
+      width: 18%;
+
+      margin-top: 10px;
+      padding: 10px;
+      font-size: 1.5vh;
+      //   top: 5%;
+      @include mobile {
+        font-size: 2vw;
+        width: 20%;
+      }
+    }
+  }
+
+  /* Winner Card */
+  .winner {
+    background: linear-gradient(135deg, #4caf50, #2e7d32);
+    color: #fff;
+    margin: 0 auto;
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    // font-size: 18px;
+    font-size: 3vh;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    width: 40%;
+    @include mobile {
+      font-size: 4vw;
+      width: 80%;
+    }
+  }
+
+  /* Table */
+  table {
+    width: 90%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    text-align: left;
+    @include mobile {
+      width: 90%;
+    }
+
+    thead {
+      background: #1f2937;
+
+      th {
+        padding: 14px;
+        color: #fff;
+        font-size: 2vh;
+        text-align: left;
+        text-transform: uppercase;
+        @include mobile {
+          font-size: 3vh;
+        }
+      }
+    }
+
+    tbody {
+      tr {
+        transition: background 0.2s;
+
+        &:hover {
+          background: #f1f5f9;
+        }
+      }
+
+      td {
+        padding: 14px;
+        border-bottom: 1px solid #e5e7eb;
+        font-size: 2vh;
+        color: #333;
+        @include mobile {
+          font-size: 3vh;
+        }
+      }
+
+      tr:last-child td {
+        border-bottom: none;
+      }
+    }
+  }
+
+  /* Score highlight */
+  td:last-child {
+    font-weight: bold;
+    color: #2563eb;
+  }
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin: 20px 0;
+  width: 40%;
+  margin: 0 auto;
+  margin-top: 2%;
+
+  button {
+    min-width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    border: 1px solid #d0d5dd;
+    background: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+
+    &:hover {
+      background: #f2f4f7;
+    }
+
+    &.active {
+      background: #2563eb;
+      color: #fff;
+      border-color: #2563eb;
+    }
+
+    &:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+  }
+}
